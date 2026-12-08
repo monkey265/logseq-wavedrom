@@ -2,5 +2,5 @@
   "name": "logseq-wavedrom",
   "version": "0.1.0",
   "main": "index.html",
-  "logseq": { "id": "logseq-wavedrom", "title": "WaveDrom" }
+  "logseq": { "id": "logseq-wavedrom", "title": "WaveDrom", "icon": "./icon.svg" }
 }
