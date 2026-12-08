@@ -21,4 +21,4 @@ The diagram replaces the code fence; click it to edit the source. Relaxed WaveJS
 
 ## Notes
 
-WaveDrom, JSON5 and `@logseq/libs` load from the jsdelivr CDN, so the plugin needs internet.
+Works offline: third-party scripts are bundled in `vendor/` (all MIT): `wavedrom` 3.x, `json5` 2.x, `@logseq/libs` 0.0.17. They were fetched from jsdelivr; re-download to update.

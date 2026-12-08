@@ -12,7 +12,7 @@ jobs:
       - name: Package
         run: |
           mkdir logseq-wavedrom
-          cp package.json index.html index.js icon.svg README.md LICENSE logseq-wavedrom/
+          cp -r package.json index.html index.js icon.svg README.md LICENSE vendor logseq-wavedrom/
           zip -r logseq-wavedrom.zip logseq-wavedrom
       - name: Publish release
         env:
